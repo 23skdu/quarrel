@@ -46,7 +46,7 @@ RUN go build -trimpath \
 # -----------------------------------------------------------------------------
 # Stage 2: Hardened Minimal Runtime Environment
 # -----------------------------------------------------------------------------
-FROM alpine:3.24 AS runtime
+FROM alpine:3.25 AS runtime
 
 LABEL org.opencontainers.image.title="Quarrel (CPU SIMD)" \
       org.opencontainers.image.description="High-performance zero-copy LLM inference engine with SIMD vectorization" \

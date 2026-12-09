@@ -101,7 +101,7 @@ CMD ["--port", "8080", "--metrics-port", "9090", "--host", "0.0.0.0"]
 # =============================================================================
 # Stage 3: CPU-only Runtime (alternative)
 # =============================================================================
-FROM --platform=$TARGETPLATFORM alpine:3.24 AS runtime-cpu
+FROM --platform=$TARGETPLATFORM alpine:3.25 AS runtime-cpu
 
 ARG WEBUI_VERSION=dev
 

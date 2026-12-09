@@ -51,7 +51,7 @@ RUN if ! command -v o64-clang >/dev/null 2>&1; then echo "ERROR: o64-clang not f
 # Runtime Stage: Artifact carrier (darwin binary cannot execute on Linux)
 # Extract with: docker create --name m quarrel:metal && docker cp m:/app/quarrel ./quarrel-metal
 # -----------------------------------------------------------------------------
-FROM alpine:3.24
+FROM alpine:3.25
 
 WORKDIR /app
 
